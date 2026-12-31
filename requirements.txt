@@ -1,0 +1,7 @@
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu
+numpy
+groq
+gradio
